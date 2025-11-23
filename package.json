@@ -1,0 +1,23 @@
+{
+  "name": "ajs-nodejs",
+  "version": "1.0.0",
+  "description": "Подключение библиотеки в Node.js",
+  "homepage": "https://github.com/M-Britvina/ajs-nodejs#readme",
+  "bugs": {
+    "url": "https://github.com/M-Britvina/ajs-nodejs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/M-Britvina/ajs-nodejs.git"
+  },
+  "license": "ISC",
+  "author": "M-Britvina",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@m-britvina/ajs": "^1.0.0"
+  }
+}
